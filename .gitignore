@@ -1,0 +1,51 @@
+# -------- Vivado build artifacts --------
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+*.wcfg
+*.os
+*.tmp
+*.backup.*
+*.zip
+vivado_*.backup.jou
+vivado_*.backup.log
+webtalk*.jou
+webtalk*.log
+hs_err_pid*.log
+tight_setup_hold_pins.txt
+
+# -------- Vivado project folders --------
+lab_7.cache/
+lab_7.hw/
+lab_7.ip_user_files/
+lab_7.runs/
+lab_7.sim/
+lab_7.tmp/
+lab_7.gen/
+.Xil/
+
+# -------- Vitis / SDK workspace artifacts --------
+workspace/.metadata/
+workspace/RemoteSystemsTempFiles/
+workspace/*/Debug/
+workspace/*/Release/
+workspace/*/.settings/
+workspace/*/sdk.log
+workspace/*_system/
+workspace/*_platform/export/
+workspace/*_platform/sw/
+
+# -------- Editor / OS junk --------
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+.DS_Store
+
+# -------- Keep these --------
+!lab_7.srcs/
+!lab_7.xpr
+!mb_block_7_wrapper.xsa

@@ -1,0 +1,75 @@
+timestamp=[2026-04-02 18:13:33], mode=WORKBENCH_START, duration=0:00:03.998, duration_ms=3998, data={}
+timestamp=[2026-04-02 18:13:34], mode=WORKBENCH_UI_INIT, duration=0:00:00.304, duration_ms=304, data={editors_count=0, platform_editors_count=0, projects_count=0, platform_projects_count=0, active_platform_editor=false, projects=}
+timestamp=[2026-04-02 18:13:34], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.069, duration_ms=69, data={}
+timestamp=[2026-04-02 18:14:00], mode=PLATFORM_CREATION, duration=0:00:01.603, duration_ms=1603, data={platform_source=dsa, os=standalone, processor=microblaze, platform=null}
+timestamp=[2026-04-02 18:14:29], mode=APP_CREATION, duration=0:00:01.162, duration_ms=1162, data={name=lab7_application, project_type=sdk, os=standalone, processor=microblaze_0, runtime=C/C++, platform=lab7_platform, application_type=application}
+timestamp=[2026-04-02 18:16:09], mode=PLATFORM_GENERATION, duration=0:00:03.381, duration_ms=3381, data={name=lab7_platform}
+timestamp=[2026-04-02 18:16:11], mode=BUILD, duration=0:00:01.519, duration_ms=1519, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-02 18:16:11], mode=BUILD, duration=0:00:00.108, duration_ms=108, data={name=lab7_application_system, configuration=Debug, clean_build=false}
+timestamp=[2026-04-02 18:16:55], mode=BUILD, duration=0:00:00.112, duration_ms=112, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-02 18:16:56], mode=BUILD, duration=0:00:00.111, duration_ms=111, data={name=lab7_application_system, configuration=Debug, clean_build=false}
+timestamp=[2026-04-02 18:34:43], mode=PLATFORM_GENERATION, duration=0:00:05.489, duration_ms=5489, data={name=lab7_platform}
+timestamp=[2026-04-02 18:34:49], mode=BUILD, duration=0:00:01.702, duration_ms=1702, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-02 18:34:50], mode=BUILD, duration=0:00:00.184, duration_ms=184, data={name=lab7_application_system, configuration=Debug, clean_build=false}
+timestamp=[2026-04-02 19:06:57], mode=PLATFORM_GENERATION, duration=0:00:06.095, duration_ms=6095, data={name=lab7_platform}
+timestamp=[2026-04-02 19:07:06], mode=BUILD, duration=0:00:01.526, duration_ms=1526, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-02 19:07:11], mode=BUILD, duration=0:00:00.117, duration_ms=117, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-02 19:07:12], mode=BUILD, duration=0:00:00.111, duration_ms=111, data={name=lab7_application_system, configuration=Debug, clean_build=false}
+timestamp=[2026-04-02 19:08:43], mode=BUILD, duration=0:00:00.171, duration_ms=171, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-02 19:08:43], mode=BUILD, duration=0:00:00.173, duration_ms=173, data={name=lab7_application_system, configuration=Debug, clean_build=false}
+timestamp=[2026-04-03 10:20:26], mode=WORKBENCH_START, duration=0:00:06.909, duration_ms=6909, data={}
+timestamp=[2026-04-03 10:20:26], mode=WORKBENCH_UI_INIT, duration=0:00:00.539, duration_ms=539, data={editors_count=4, platform_editors_count=1, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=RemoteSystemsTempFiles,lab7_application,lab7_application_system,lab7_platform}
+timestamp=[2026-04-03 10:20:27], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.144, duration_ms=144, data={}
+timestamp=[2026-04-06 18:38:08], mode=WORKBENCH_START, duration=0:00:07.436, duration_ms=7436, data={}
+timestamp=[2026-04-06 18:38:09], mode=WORKBENCH_UI_INIT, duration=0:00:00.522, duration_ms=522, data={editors_count=4, platform_editors_count=1, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=RemoteSystemsTempFiles,lab7_application,lab7_application_system,lab7_platform}
+timestamp=[2026-04-06 18:38:09], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.107, duration_ms=107, data={}
+timestamp=[2026-04-06 18:40:15], mode=PLATFORM_GENERATION, duration=0:00:08.837, duration_ms=8837, data={name=lab7_platform}
+timestamp=[2026-04-06 18:40:22], mode=BUILD, duration=0:00:02.804, duration_ms=2804, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 18:40:23], mode=BUILD, duration=0:00:00.202, duration_ms=202, data={name=lab7_application_system, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 18:42:09], mode=BUILD, duration=0:00:00.338, duration_ms=338, data={name=lab7_application, configuration=Debug, clean_build=true}
+timestamp=[2026-04-06 18:42:10], mode=BUILD, duration=0:00:01.523, duration_ms=1523, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 18:42:11], mode=BUILD, duration=0:00:00.139, duration_ms=139, data={name=lab7_application_system, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 18:48:15], mode=BUILD, duration=0:00:00.998, duration_ms=998, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 18:48:15], mode=BUILD, duration=0:00:00.109, duration_ms=109, data={name=lab7_application_system, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 18:53:10], mode=BUILD, duration=0:00:00.881, duration_ms=881, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 18:53:10], mode=BUILD, duration=0:00:00.110, duration_ms=110, data={name=lab7_application_system, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 18:54:38], mode=BUILD, duration=0:00:01.535, duration_ms=1535, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 18:54:38], mode=BUILD, duration=0:00:00.208, duration_ms=208, data={name=lab7_application_system, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 19:03:04], mode=BUILD, duration=0:00:00.312, duration_ms=312, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 19:03:31], mode=BUILD, duration=0:00:01.015, duration_ms=1015, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 19:03:31], mode=BUILD, duration=0:00:00.190, duration_ms=190, data={name=lab7_application_system, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 19:07:27], mode=BUILD, duration=0:00:00.332, duration_ms=332, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 19:07:43], mode=BUILD, duration=0:00:00.333, duration_ms=333, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 19:07:47], mode=BUILD, duration=0:00:00.332, duration_ms=332, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 19:08:13], mode=BUILD, duration=0:00:01.086, duration_ms=1086, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 19:08:13], mode=BUILD, duration=0:00:00.221, duration_ms=221, data={name=lab7_application_system, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 19:15:41], mode=BUILD, duration=0:00:00.315, duration_ms=315, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 19:17:10], mode=BUILD, duration=0:00:01.333, duration_ms=1333, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 19:17:10], mode=BUILD, duration=0:00:00.190, duration_ms=190, data={name=lab7_application_system, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 19:17:21], mode=BUILD, duration=0:00:01.019, duration_ms=1019, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 19:17:22], mode=BUILD, duration=0:00:00.207, duration_ms=207, data={name=lab7_application_system, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 19:17:31], mode=BUILD, duration=0:00:01.020, duration_ms=1020, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 19:17:31], mode=BUILD, duration=0:00:00.191, duration_ms=191, data={name=lab7_application_system, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 19:18:02], mode=BUILD, duration=0:00:00.213, duration_ms=213, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 19:18:02], mode=BUILD, duration=0:00:00.218, duration_ms=218, data={name=lab7_application_system, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 19:19:56], mode=BUILD, duration=0:00:01.246, duration_ms=1246, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 19:19:57], mode=BUILD, duration=0:00:00.221, duration_ms=221, data={name=lab7_application_system, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 19:22:47], mode=BUILD, duration=0:00:01.525, duration_ms=1525, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-06 19:22:48], mode=BUILD, duration=0:00:00.220, duration_ms=220, data={name=lab7_application_system, configuration=Debug, clean_build=false}
+timestamp=[2026-04-09 22:49:16], mode=WORKBENCH_START, duration=0:00:12.317, duration_ms=12317, data={}
+timestamp=[2026-04-09 22:49:17], mode=WORKBENCH_UI_INIT, duration=0:00:00.836, duration_ms=836, data={editors_count=6, platform_editors_count=1, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=RemoteSystemsTempFiles,lab7_application,lab7_application_system,lab7_platform}
+timestamp=[2026-04-09 22:49:17], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.167, duration_ms=167, data={}
+timestamp=[2026-04-10 01:18:08], mode=PLATFORM_GENERATION, duration=0:00:04.594, duration_ms=4594, data={name=lab7_platform}
+timestamp=[2026-04-10 01:18:12], mode=BUILD, duration=0:00:03.458, duration_ms=3458, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-10 01:18:18], mode=BUILD, duration=0:00:00.594, duration_ms=594, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-10 01:19:09], mode=BUILD, duration=0:00:00.689, duration_ms=689, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-10 01:19:55], mode=BUILD, duration=0:00:05.174, duration_ms=5174, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-10 01:19:56], mode=BUILD, duration=0:00:00.359, duration_ms=359, data={name=lab7_application_system, configuration=Debug, clean_build=false}
+timestamp=[2026-04-10 01:20:00], mode=BUILD, duration=0:00:00.270, duration_ms=270, data={name=lab7_application, configuration=Debug, clean_build=false}
+timestamp=[2026-04-10 01:20:01], mode=BUILD, duration=0:00:00.254, duration_ms=254, data={name=lab7_application_system, configuration=Debug, clean_build=false}
+timestamp=[2026-04-10 11:43:26], mode=WORKBENCH_START, duration=0:00:12.432, duration_ms=12432, data={}
+timestamp=[2026-04-10 11:43:27], mode=WORKBENCH_UI_INIT, duration=0:00:01.185, duration_ms=1185, data={editors_count=3, platform_editors_count=0, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=RemoteSystemsTempFiles,lab7_application,lab7_application_system,lab7_platform}
+timestamp=[2026-04-10 11:43:28], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.197, duration_ms=197, data={}
+timestamp=[2026-04-20 19:22:20], mode=WORKBENCH_START, duration=0:00:07.684, duration_ms=7684, data={}
+timestamp=[2026-04-20 19:22:21], mode=WORKBENCH_UI_INIT, duration=0:00:00.836, duration_ms=836, data={editors_count=3, platform_editors_count=0, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=RemoteSystemsTempFiles,lab7_application,lab7_application_system,lab7_platform}
+timestamp=[2026-04-20 19:22:22], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.111, duration_ms=111, data={}
